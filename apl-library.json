@@ -1,20 +1,20 @@
 {
-  "name": "flask_debugtoolbar",
-  "package": "Flask-DebugToolbar",
-  "version": "1.0.0",
-  "title": "مكتبة flask_debugtoolbar — مكتبة flask_debugtoolbar للغة APL للغة APL",
-  "description": "مكتبة flask_debugtoolbar للغة APL. كلمات عربية للغة APL تلف حزمة flask_debugtoolbar.",
-  "entry": "flask_debugtoolbar_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Flask-DebugToolbar"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_debugtoolbar"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_debugtoolbar"
+ "name": "flask_debugtoolbar",
+ "package": "Flask-DebugToolbar",
+ "version": "1.0.0",
+ "title": "مكتبة flask_debugtoolbar للغة APL",
+ "description": "مكتبة flask_debugtoolbar للغة APL. كلمات عربية للغة APL تلف حزمة flask_debugtoolbar.",
+ "entry": "flask_debugtoolbar_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Flask-DebugToolbar"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_debugtoolbar"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_debugtoolbar"
 }
